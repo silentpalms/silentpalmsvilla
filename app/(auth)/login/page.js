@@ -4,24 +4,13 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
 import { signIn } from "next-auth/react";
-import { Cormorant } from "next/font/google";
-import { Poppins } from "next/font/google";
+import { cormorant, poppins } from "@/app/fonts";
 import { HiArrowLongRight } from "react-icons/hi2";
 import { Spin } from "antd";
 import { CheckCircleIcon } from "@heroicons/react/24/solid";
 import axios from "axios";
 import Skeleton from "@mui/material/Skeleton";
 import Stack from "@mui/material/Stack";
-
-
-const cormorant = Cormorant({
-  subsets: ["cyrillic"],
-  weight: ["300", "400", "600", "700"],
-});
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
-});
 
 
 const page = () => {

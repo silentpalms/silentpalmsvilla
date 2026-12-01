@@ -2,12 +2,8 @@ import { useEffect, useState } from "react";
 import Slider from "react-slick";
 import Image from "next/image";
 import Link from "next/link";
-import { Cormorant } from "next/font/google";
+import { cormorant } from "@/app/fonts";
 import axios from "axios";
-const cormorant = Cormorant({
-  subsets: ["cyrillic"],
-  weight: ["300", "400", "600", "700"],
-});
 
 const HeroSlider = () => {
   const [imagesLoaded, setImagesLoaded] = useState(false);

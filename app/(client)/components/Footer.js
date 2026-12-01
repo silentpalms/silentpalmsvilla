@@ -1,16 +1,11 @@
 "use client"
 
 import Link from "next/link";
-import { Karla } from "next/font/google";
+import { karla } from "@/app/fonts";
 import { SlLocationPin, SlPhone } from "react-icons/sl";
 import { VscMail } from "react-icons/vsc";
 import { AiOutlineSend } from "react-icons/ai";
 import { BsWhatsapp, BsFacebook, BsInstagram } from "react-icons/bs";
-
-const karla = Karla({
-  subsets: ["latin"],
-  weight: ["300", "400", "600", "700"],
-});
 
 const Footer = () => {
   return (

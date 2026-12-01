@@ -1,11 +1,6 @@
-import { Cormorant } from "next/font/google";
+import { cormorant } from "@/app/fonts";
 import { useState, useRef } from "react";
 import axios from "axios";
-
-const cormorant = Cormorant({
-  subsets: ["cyrillic"],
-  weight: ["300", "400", "600", "700"],
-});
 
 const Review = () => {
   const [val, setVal] = useState(null);

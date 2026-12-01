@@ -1,12 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Cormorant } from "next/font/google";
-
-
-const cormorant = Cormorant({
-  subsets: ["cyrillic"],
-  weight: ["300", "400", "600", "700"],
-});
+import { cormorant } from "@/app/fonts";
 
 
 

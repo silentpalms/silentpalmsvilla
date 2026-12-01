@@ -1,13 +1,8 @@
 import Heading from "./Heading";
-import { Cormorant } from "next/font/google";
+import { cormorant } from "@/app/fonts";
 import { motion } from "framer-motion";
 import { GiPalmTree } from "react-icons/gi";
 import { IoLocation, IoBedSharp } from "react-icons/io5";
-
-const cormorant = Cormorant({
-  subsets: ["cyrillic"],
-  weight: ["300", "400", "600", "700"],
-});
 
 const Why = () => {
   return (

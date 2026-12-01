@@ -2,13 +2,7 @@
 
 import { useRef } from "react";
 
-import { Cormorant } from "next/font/google";
-
-
-const cormorant = Cormorant({
-  subsets: ["cyrillic"],
-  weight: ["300", "400", "600", "700"],
-});
+import { cormorant } from "@/app/fonts";
 
 const Video = () => {
   const videoRef = useRef();

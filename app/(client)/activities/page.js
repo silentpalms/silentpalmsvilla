@@ -1,11 +1,6 @@
 import Image from "next/image";
-import { Cormorant } from "next/font/google";
+import { cormorant } from "@/app/fonts";
 import Heading from "../components/Heading";
-
-const cormorant = Cormorant({
-  subsets: ["cyrillic"],
-  weight: ["300", "400", "600", "700"],
-});
 
 const page = () => {
   return (

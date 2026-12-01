@@ -1,12 +1,7 @@
-import { Karla } from "next/font/google";
+import { karla } from "@/app/fonts";
 import Footer from "./Footer";
 import Navbar from "./Navbar";
 import TawkMessengerReact from "@tawk.to/tawk-messenger-react";
-
-const karla = Karla({
-  subsets: ["latin"],
-  weight: ["300", "400", "600", "700"],
-});
 
 export default function ClientLayout({ children, open }) {
   return (

@@ -1,10 +1,5 @@
-import { Poppins } from "next/font/google";
+import { poppins } from "@/app/fonts";
 import Nav from "./Nav";
-
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["100", "200", "300", "400"],
-});
 const AdminLayout = ({ children }) => {
   return (
     <div className={`${poppins.className}`}>

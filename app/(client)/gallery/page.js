@@ -1,10 +1,5 @@
 import Image from "next/image";
-import { Cormorant } from "next/font/google";
-
-const cormorant = Cormorant({
-  subsets: ["cyrillic"],
-  weight: ["300", "400", "600", "700"],
-});
+import { cormorant } from "@/app/fonts";
 
 const images = [
     "https://res.cloudinary.com/isadia94/image/upload/v1691053980/silentpalms/g3th6pxwh9pewlkbxmjx.jpg",
